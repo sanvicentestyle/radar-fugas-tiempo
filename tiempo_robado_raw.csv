@@ -1,0 +1,211 @@
+id_registro,fecha,dia_semana,franja_horaria,fuente_ladron,origen_anonimizado,tipo_bloque,duracion_min,interrupciones_previas,nivel_foco_previo
+REG-001,2026-10-01,Thursday,Tarde,Traslados/Espera,Ruta_C******,Planeado desbordado,41.7,1,1.0
+REG-002,2026-10-01,Thursday,Tarde,Mensajes/Chats,K**** O*****,No planeado,10.2,4,3.0
+REG-003,2026-10-01,Thursday,Noche,Interrupciones/Encargos,Encargo_C***,No planeado,37.3,3,3.0
+REG-004,2026-10-02,Friday,Noche,Interrupciones/Encargos,A****_C***,Planeado desbordado,49.3,1,3.0
+REG-005,2026-10-02,Friday,Mañana,Redes/Video,TikT***_Feed,Planeado desbordado,43.6,3,2.0
+REG-006,2026-10-02,Friday,Noche,Redes/Video,TikT***_Feed,No planeado,33.3,0,3.0
+REG-007,2026-10-03,Saturday,Noche,Interrupciones/Encargos,T*******,No planeado,14.6,1,4.0
+REG-008,2026-10-03,Saturday,Noche,Interrupciones/Encargos,Mandado_C***,No planeado,230.0,2,2.0
+REG-009,2026-10-03,Saturday,Noche,Redes/Video,YT_S*****,No planeado,37.6,0,3.0
+REG-010,2026-10-04,Sunday,Noche,Interrupciones/Encargos,Mandado_C***,Planeado desbordado,24.5,2,2.0
+REG-011,2026-10-04,Sunday,Mañana,Redes/Video,Stream_L***,No planeado,53.3,0,3.0
+REG-012,2026-10-04,Sunday,Noche,Redes/Video,YT_S*****,No planeado,14.7,0,1.0
+REG-013,2026-10-05,Monday,Tarde,Interrupciones/Encargos,T*******,Planeado desbordado,22.3,3,2.0
+REG-014,2026-10-05,Monday,Tarde,Mensajes/Chats,K**** O*****,No planeado,21.1,3,3.0
+REG-015,2026-10-05,Monday,Mañana,Interrupciones/Encargos,A****_C***,No planeado,37.0,0,4.0
+REG-016,2026-10-06,Tuesday,Tarde,Mensajes/Chats,G*** N*****,No planeado,9.6,4,1.0
+REG-017,2026-10-06,Tuesday,Tarde,Mensajes/Chats,Grp_T******,No planeado,15.1,3,2.0
+REG-018,2026-10-06,Tuesday,Noche,Mensajes/Chats,Grp_T******,Planeado desbordado,11.7,1,1.0
+REG-019,2026-10-07,Wednesday,Noche,Interrupciones/Encargos,T*******,Planeado desbordado,7.6,0,2.0
+REG-020,2026-10-07,Wednesday,Tarde,Interrupciones/Encargos,Mandado_C***,Planeado desbordado,28.0,3,3.0
+REG-021,2026-10-07,Wednesday,Mañana,Mensajes/Chats,G*** N*****,No planeado,19.1,6,3.0
+REG-022,2026-10-08,Thursday,Noche,Mensajes/Chats,V***_B**,No planeado,16.6,2,5.0
+REG-023,2026-10-08,Thursday,Noche,Interrupciones/Encargos,Mandado_C***,No planeado,36.6,3,3.0
+REG-024,2026-10-08,Thursday,Noche,Mensajes/Chats,F*****,No planeado,38.0,3,2.0
+REG-025,2026-10-09,Friday,Mañana,Mensajes/Chats,G*** N*****,Planeado desbordado,44.2,2,3.0
+REG-026,2026-10-09,Friday,Mañana,Cambio de contexto/Procrastinacion,Sin_Etq_*,No planeado,31.3,1,3.0
+REG-027,2026-10-09,Friday,Madrugada,Interrupciones/Encargos,Mandado_C***,Planeado desbordado,14.6,2,4.0
+REG-028,2026-10-10,Saturday,Tarde,Mensajes/Chats,D**** S******,No planeado,24.2,3,4.0
+REG-029,2026-10-10,Saturday,Mañana,Redes/Video,YT_S*****,No planeado,31.7,2,1.0
+REG-030,2026-10-10,Saturday,Tarde,Traslados/Espera,Espera_T*****,No planeado,43.0,1,2.0
+REG-031,2026-10-11,Sunday,Mañana,Mensajes/Chats,V***_B**,No planeado,37.0,0,3.0
+REG-032,2026-10-11,Sunday,Tarde,Redes/Video,Stream_L***,Planeado desbordado,131.1,1,3.0
+REG-033,2026-10-11,Sunday,Mañana,Redes/Video,Reels_I***,No planeado,45.8,1,4.0
+REG-034,2026-10-12,Monday,Noche,Mensajes/Chats,D**** S******,Planeado desbordado,27.3,5,2.0
+REG-035,2026-10-12,Monday,Tarde,Redes/Video,TikT***_Feed,No planeado,38.3,1,1.0
+REG-036,2026-10-12,Monday,Tarde,Redes/Video,TikT***_Feed,No planeado,50.2,2,4.0
+REG-037,2026-10-13,Tuesday,Tarde,Redes/Video,Reels_I***,Planeado desbordado,70.6,3,2.0
+REG-038,2026-10-13,Tuesday,Noche,Interrupciones/Encargos,T*******,No planeado,38.9,1,5.0
+REG-039,2026-10-13,Tuesday,Madrugada,Mensajes/Chats,K**** O*****,Planeado desbordado,13.2,4,1.0
+REG-040,2026-10-14,Wednesday,Tarde,Mensajes/Chats,F*****,No planeado,14.2,4,1.0
+REG-041,2026-10-14,Wednesday,Mañana,Mensajes/Chats,K**** O*****,Planeado desbordado,24.5,3,3.0
+REG-042,2026-10-14,Wednesday,Tarde,Redes/Video,Reels_I***,No planeado,11.1,0,
+REG-043,2026-10-15,Thursday,Tarde,Traslados/Espera,Trafico_A**,Planeado desbordado,74.4,2,4.0
+REG-044,2026-10-15,Thursday,Noche,Mensajes/Chats,Grp_T******,No planeado,18.5,1,2.0
+REG-045,2026-10-15,Thursday,Tarde,Traslados/Espera,Trafico_A**,No planeado,46.2,1,3.0
+REG-046,2026-10-16,Friday,Noche,Cambio de contexto/Procrastinacion,PC_X**,No planeado,,1,3.0
+REG-047,2026-10-16,Friday,Mañana,Mensajes/Chats,V***_B**,No planeado,39.3,4,3.0
+REG-048,2026-10-16,Friday,Mañana,Traslados/Espera,Retraso_M***,Planeado desbordado,27.3,0,4.0
+REG-049,2026-10-17,Saturday,Noche,Interrupciones/Encargos,Mandado_C***,No planeado,28.3,0,4.0
+REG-050,2026-10-17,Saturday,Noche,Mensajes/Chats,K**** O*****,No planeado,39.3,4,2.0
+REG-051,2026-10-17,Saturday,Mañana,Interrupciones/Encargos,Llamada_N****,No planeado,15.7,0,2.0
+REG-052,2026-10-18,Sunday,Tarde,Interrupciones/Encargos,T*******,No planeado,25.5,2,4.0
+REG-053,2026-10-18,Sunday,Tarde,Mensajes/Chats,Grp_T******,No planeado,,1,3.0
+REG-054,2026-10-18,Sunday,Noche,Redes/Video,Reels_I***,No planeado,4.6,1,1.0
+REG-055,2026-10-19,Monday,Tarde,Mensajes/Chats,V***_B**,No planeado,15.3,2,2.0
+REG-056,2026-10-19,Monday,Noche,Redes/Video,Shorts_Y*,No planeado,,2,3.0
+REG-057,2026-10-19,Monday,Tarde,Cambio de contexto/Procrastinacion,Tab_S**,No planeado,245.5,2,3.0
+REG-058,2026-10-20,Tuesday,Tarde,Redes/Video,Shorts_Y*,No planeado,8.6,2,1.0
+REG-059,2026-10-20,Tuesday,Noche,Mensajes/Chats,G*** N*****,No planeado,5.4,4,3.0
+REG-060,2026-10-20,Tuesday,Mañana,Interrupciones/Encargos,T*******,No planeado,,1,2.0
+REG-061,2026-10-21,Wednesday,Noche,Interrupciones/Encargos,T*******,Planeado desbordado,15.1,0,4.0
+REG-062,2026-10-21,Wednesday,Tarde,Traslados/Espera,Espera_T*****,No planeado,24.0,0,2.0
+REG-063,2026-10-21,Wednesday,Tarde,Mensajes/Chats,D**** S******,No planeado,9.6,2,1.0
+REG-064,2026-10-22,Thursday,Noche,Interrupciones/Encargos,T*******,Planeado desbordado,34.2,0,2.0
+REG-065,2026-10-22,Thursday,Tarde,Traslados/Espera,Espera_T*****,Planeado desbordado,24.1,4,1.0
+REG-066,2026-10-22,Thursday,Noche,Cambio de contexto/Procrastinacion,PC_X**,No planeado,15.8,1,3.0
+REG-067,2026-10-23,Friday,Tarde,Redes/Video,Stream_L***,No planeado,8.2,1,
+REG-068,2026-10-23,Friday,Noche,Redes/Video,Reels_I***,Planeado desbordado,14.6,4,5.0
+REG-069,2026-10-23,Friday,Madrugada,Interrupciones/Encargos,Llamada_N****,Planeado desbordado,7.7,1,1.0
+REG-070,2026-10-24,Saturday,Madrugada,Redes/Video,Reels_I***,No planeado,27.8,3,2.0
+REG-071,2026-10-24,Saturday,Mañana,Traslados/Espera,Espera_T*****,No planeado,50.2,0,2.0
+REG-072,2026-10-24,Saturday,Noche,Traslados/Espera,Trafico_A**,Planeado desbordado,118.0,1,2.0
+REG-073,2026-10-25,Sunday,Tarde,Mensajes/Chats,D**** S******,Planeado desbordado,,0,2.0
+REG-074,2026-10-25,Sunday,Noche,Mensajes/Chats,G*** N*****,No planeado,22.5,3,2.0
+REG-075,2026-10-25,Sunday,Tarde,Mensajes/Chats,V***_B**,Planeado desbordado,5.4,4,3.0
+REG-076,2026-10-26,Monday,Tarde,Cambio de contexto/Procrastinacion,Tab_S**,No planeado,33.3,1,3.0
+REG-077,2026-10-26,Monday,Tarde,Interrupciones/Encargos,T*******,No planeado,5.7,3,3.0
+REG-078,2026-10-26,Monday,Tarde,Cambio de contexto/Procrastinacion,Pestanas_V***,Planeado desbordado,51.4,2,1.0
+REG-079,2026-10-27,Tuesday,Tarde,Cambio de contexto/Procrastinacion,Lap_G*,No planeado,21.5,3,
+REG-080,2026-10-27,Tuesday,Noche,Cambio de contexto/Procrastinacion,Pestanas_V***,No planeado,19.2,1,2.0
+REG-081,2026-10-27,Tuesday,Mañana,Redes/Video,TikT***_Feed,Planeado desbordado,2.2,0,2.0
+REG-082,2026-10-28,Wednesday,Tarde,Redes/Video,TikT***_Feed,No planeado,26.0,0,
+REG-083,2026-10-28,Wednesday,Mañana,Interrupciones/Encargos,Llamada_N****,No planeado,38.2,1,3.0
+REG-084,2026-10-28,Wednesday,Tarde,Mensajes/Chats,F*****,No planeado,2.0,4,4.0
+REG-085,2026-10-29,Thursday,Mañana,Interrupciones/Encargos,Encargo_C***,No planeado,32.4,1,1.0
+REG-086,2026-10-29,Thursday,Mañana,Mensajes/Chats,V***_B**,Planeado desbordado,26.2,0,4.0
+REG-087,2026-10-29,Thursday,Mañana,Interrupciones/Encargos,Mandado_C***,No planeado,78.3,2,4.0
+REG-088,2026-10-30,Friday,Noche,Traslados/Espera,Espera_T*****,No planeado,88.7,4,2.0
+REG-089,2026-10-30,Friday,Mañana,Interrupciones/Encargos,Encargo_C***,No planeado,4.3,1,3.0
+REG-090,2026-10-30,Friday,Noche,Mensajes/Chats,K**** O*****,Planeado desbordado,8.9,4,3.0
+REG-091,2026-10-31,Saturday,Madrugada,Redes/Video,TikT***_Feed,No planeado,61.4,0,5.0
+REG-092,2026-10-31,Saturday,Noche,Cambio de contexto/Procrastinacion,PC_X**,No planeado,11.2,1,2.0
+REG-093,2026-10-31,Saturday,Noche,Interrupciones/Encargos,Encargo_C***,No planeado,30.6,1,4.0
+REG-094,2026-11-01,Sunday,Tarde,Interrupciones/Encargos,Llamada_N****,Planeado desbordado,33.7,4,3.0
+REG-095,2026-11-01,Sunday,Tarde,Redes/Video,Reels_I***,No planeado,31.7,3,1.0
+REG-096,2026-11-01,Sunday,Madrugada,Cambio de contexto/Procrastinacion,PC_X**,No planeado,88.0,3,3.0
+REG-097,2026-11-02,Monday,Tarde,Traslados/Espera,Espera_T*****,No planeado,140.2,3,4.0
+REG-098,2026-11-02,Monday,Tarde,Cambio de contexto/Procrastinacion,Pestanas_V***,Planeado desbordado,,2,5.0
+REG-099,2026-11-02,Monday,Madrugada,Interrupciones/Encargos,Encargo_C***,No planeado,25.8,0,3.0
+REG-100,2026-11-03,Tuesday,Noche,Mensajes/Chats,G*** N*****,No planeado,20.1,2,3.0
+REG-101,2026-11-03,Tuesday,Mañana,Mensajes/Chats,V***_B**,No planeado,30.9,2,2.0
+REG-102,2026-11-03,Tuesday,Mañana,Redes/Video,Stream_L***,No planeado,62.8,2,3.0
+REG-103,2026-11-04,Wednesday,Mañana,Cambio de contexto/Procrastinacion,Sin_Etq_*,No planeado,5.3,1,1.0
+REG-104,2026-11-04,Wednesday,Mañana,Interrupciones/Encargos,Llamada_N****,No planeado,12.4,0,4.0
+REG-105,2026-11-04,Wednesday,Tarde,Redes/Video,TikT***_Feed,No planeado,114.2,2,2.0
+REG-106,2026-11-05,Thursday,Tarde,Mensajes/Chats,D**** S******,Planeado desbordado,10.4,1,3.0
+REG-107,2026-11-05,Thursday,Noche,Cambio de contexto/Procrastinacion,Lap_G*,No planeado,20.9,1,1.0
+REG-108,2026-11-05,Thursday,Noche,Cambio de contexto/Procrastinacion,Lap_G*,No planeado,31.1,2,2.0
+REG-109,2026-11-06,Friday,Tarde,Cambio de contexto/Procrastinacion,Pestanas_V***,Planeado desbordado,8.8,0,3.0
+REG-110,2026-11-06,Friday,Mañana,Mensajes/Chats,Grp_T******,Planeado desbordado,26.3,3,
+REG-111,2026-11-06,Friday,Noche,Traslados/Espera,Trafico_A**,No planeado,12.5,0,3.0
+REG-112,2026-11-07,Saturday,Noche,Redes/Video,Shorts_Y*,No planeado,18.1,2,3.0
+REG-113,2026-11-07,Saturday,Madrugada,Mensajes/Chats,F*****,No planeado,19.6,0,4.0
+REG-114,2026-11-07,Saturday,Tarde,Interrupciones/Encargos,Mandado_C***,Planeado desbordado,9.2,2,2.0
+REG-115,2026-11-08,Sunday,Tarde,Cambio de contexto/Procrastinacion,Sin_Etq_*,No planeado,46.5,2,1.0
+REG-116,2026-11-08,Sunday,Tarde,Cambio de contexto/Procrastinacion,Tab_S**,Planeado desbordado,33.9,2,4.0
+REG-117,2026-11-08,Sunday,Tarde,Traslados/Espera,Espera_T*****,Planeado desbordado,81.0,2,2.0
+REG-118,2026-11-09,Monday,Noche,Mensajes/Chats,G*** N*****,Planeado desbordado,42.3,1,1.0
+REG-119,2026-11-09,Monday,Mañana,Cambio de contexto/Procrastinacion,Pestanas_V***,Planeado desbordado,18.4,0,2.0
+REG-120,2026-11-09,Monday,Madrugada,Interrupciones/Encargos,Llamada_N****,No planeado,220.0,3,3.0
+REG-121,2026-11-10,Tuesday,Tarde,Cambio de contexto/Procrastinacion,PC_X**,Planeado desbordado,23.7,0,2.0
+REG-122,2026-11-10,Tuesday,Madrugada,Redes/Video,YT_S*****,Planeado desbordado,32.7,1,3.0
+REG-123,2026-11-10,Tuesday,Madrugada,Mensajes/Chats,K**** O*****,Planeado desbordado,29.3,6,4.0
+REG-124,2026-11-11,Wednesday,Tarde,Mensajes/Chats,G*** N*****,No planeado,8.4,3,3.0
+REG-125,2026-11-11,Wednesday,Mañana,Traslados/Espera,Espera_T*****,Planeado desbordado,7.8,0,2.0
+REG-126,2026-11-11,Wednesday,Tarde,Mensajes/Chats,V***_B**,No planeado,25.6,2,3.0
+REG-127,2026-11-12,Thursday,Noche,Cambio de contexto/Procrastinacion,Sin_Etq_*,No planeado,16.6,1,2.0
+REG-128,2026-11-12,Thursday,Noche,Interrupciones/Encargos,Mandado_C***,Planeado desbordado,49.9,2,3.0
+REG-129,2026-11-12,Thursday,Tarde,Redes/Video,YT_S*****,No planeado,17.6,2,1.0
+REG-130,2026-11-13,Friday,Noche,Redes/Video,Stream_L***,Planeado desbordado,70.0,2,3.0
+REG-131,2026-11-13,Friday,Mañana,Interrupciones/Encargos,Llamada_N****,No planeado,17.8,0,2.0
+REG-132,2026-11-13,Friday,Noche,Interrupciones/Encargos,Mandado_C***,No planeado,10.1,0,1.0
+REG-133,2026-11-14,Saturday,Mañana,Traslados/Espera,Retraso_M***,No planeado,44.5,1,3.0
+REG-134,2026-11-14,Saturday,Tarde,Redes/Video,Shorts_Y*,No planeado,54.1,0,3.0
+REG-135,2026-11-14,Saturday,Mañana,Mensajes/Chats,D**** S******,Planeado desbordado,37.9,2,2.0
+REG-136,2026-11-15,Sunday,Madrugada,Cambio de contexto/Procrastinacion,Pestanas_V***,Planeado desbordado,22.5,0,1.0
+REG-137,2026-11-15,Sunday,Tarde,Traslados/Espera,Ruta_C******,No planeado,19.6,2,2.0
+REG-138,2026-11-15,Sunday,Tarde,Mensajes/Chats,V***_B**,Planeado desbordado,8.1,3,3.0
+REG-139,2026-11-16,Monday,Mañana,Interrupciones/Encargos,T*******,No planeado,27.4,0,2.0
+REG-140,2026-11-16,Monday,Tarde,Cambio de contexto/Procrastinacion,Pestanas_V***,No planeado,86.0,1,
+REG-141,2026-11-16,Monday,Mañana,Interrupciones/Encargos,Encargo_C***,No planeado,28.4,0,2.0
+REG-142,2026-11-17,Tuesday,Tarde,Cambio de contexto/Procrastinacion,Tab_S**,No planeado,29.3,0,5.0
+REG-143,2026-11-17,Tuesday,Noche,Mensajes/Chats,K**** O*****,Planeado desbordado,,1,1.0
+REG-144,2026-11-17,Tuesday,Noche,Cambio de contexto/Procrastinacion,Tab_S**,Planeado desbordado,48.1,2,3.0
+REG-145,2026-11-18,Wednesday,Noche,Interrupciones/Encargos,Llamada_N****,No planeado,16.5,4,3.0
+REG-146,2026-11-18,Wednesday,Mañana,Redes/Video,TikT***_Feed,No planeado,66.5,2,2.0
+REG-147,2026-11-18,Wednesday,Madrugada,Cambio de contexto/Procrastinacion,Sin_Etq_*,No planeado,13.9,1,4.0
+REG-148,2026-11-19,Thursday,Tarde,Interrupciones/Encargos,T*******,No planeado,45.7,1,2.0
+REG-149,2026-11-19,Thursday,Tarde,Mensajes/Chats,V***_B**,Planeado desbordado,,4,4.0
+REG-150,2026-11-19,Thursday,Tarde,Cambio de contexto/Procrastinacion,Tab_S**,No planeado,30.7,0,4.0
+REG-151,2026-11-20,Friday,Noche,Traslados/Espera,Espera_T*****,No planeado,11.8,1,3.0
+REG-152,2026-11-20,Friday,Tarde,Redes/Video,Shorts_Y*,No planeado,3.0,0,2.0
+REG-153,2026-11-20,Friday,Madrugada,Cambio de contexto/Procrastinacion,PC_X**,Planeado desbordado,24.7,0,2.0
+REG-154,2026-11-21,Saturday,Noche,Mensajes/Chats,V***_B**,No planeado,10.2,4,2.0
+REG-155,2026-11-21,Saturday,Tarde,Traslados/Espera,Trafico_A**,No planeado,12.3,1,3.0
+REG-156,2026-11-21,Saturday,Noche,Mensajes/Chats,V***_B**,No planeado,26.3,1,4.0
+REG-157,2026-11-22,Sunday,Mañana,Mensajes/Chats,Grp_T******,No planeado,72.7,2,3.0
+REG-158,2026-11-22,Sunday,Noche,Interrupciones/Encargos,Mandado_C***,No planeado,19.7,1,3.0
+REG-159,2026-11-22,Sunday,Mañana,Cambio de contexto/Procrastinacion,Lap_G*,Planeado desbordado,11.8,2,3.0
+REG-160,2026-11-23,Monday,Noche,Mensajes/Chats,G*** N*****,No planeado,4.3,4,4.0
+REG-161,2026-11-23,Monday,Tarde,Mensajes/Chats,D**** S******,Planeado desbordado,22.7,1,4.0
+REG-162,2026-11-23,Monday,Noche,Mensajes/Chats,G*** N*****,No planeado,4.6,5,3.0
+REG-163,2026-11-24,Tuesday,Mañana,Mensajes/Chats,Grp_T******,Planeado desbordado,31.3,3,3.0
+REG-164,2026-11-24,Tuesday,Madrugada,Cambio de contexto/Procrastinacion,Pestanas_V***,No planeado,,0,2.0
+REG-165,2026-11-24,Tuesday,Madrugada,Interrupciones/Encargos,T*******,No planeado,87.4,1,2.0
+REG-166,2026-11-25,Wednesday,Tarde,Cambio de contexto/Procrastinacion,Pestanas_V***,No planeado,205.0,1,4.0
+REG-167,2026-11-25,Wednesday,Mañana,Interrupciones/Encargos,Encargo_C***,No planeado,41.0,2,4.0
+REG-168,2026-11-25,Wednesday,Mañana,Cambio de contexto/Procrastinacion,Sin_Etq_*,No planeado,60.8,2,2.0
+REG-169,2026-11-26,Thursday,Tarde,Mensajes/Chats,K**** O*****,No planeado,44.0,1,5.0
+REG-170,2026-11-26,Thursday,Mañana,Redes/Video,YT_S*****,Planeado desbordado,,2,3.0
+REG-171,2026-11-26,Thursday,Noche,Redes/Video,Reels_I***,Planeado desbordado,34.7,2,4.0
+REG-172,2026-11-27,Friday,Mañana,Redes/Video,Reels_I***,Planeado desbordado,26.9,0,4.0
+REG-173,2026-11-27,Friday,Tarde,Cambio de contexto/Procrastinacion,Lap_G*,No planeado,36.4,1,5.0
+REG-174,2026-11-27,Friday,Noche,Cambio de contexto/Procrastinacion,PC_X**,Planeado desbordado,7.0,0,
+REG-175,2026-11-28,Saturday,Tarde,Mensajes/Chats,G*** N*****,No planeado,29.7,2,
+REG-176,2026-11-28,Saturday,Tarde,Traslados/Espera,Ruta_C******,Planeado desbordado,40.5,1,3.0
+REG-177,2026-11-28,Saturday,Noche,Mensajes/Chats,K**** O*****,No planeado,38.7,1,3.0
+REG-178,2026-11-29,Sunday,Noche,Mensajes/Chats,V***_B**,Planeado desbordado,32.9,8,4.0
+REG-179,2026-11-29,Sunday,Tarde,Redes/Video,Stream_L***,No planeado,69.6,2,2.0
+REG-180,2026-11-29,Sunday,Noche,Cambio de contexto/Procrastinacion,PC_X**,Planeado desbordado,78.7,1,3.0
+REG-181,2026-11-30,Monday,Tarde,Redes/Video,Shorts_Y*,No planeado,15.2,0,1.0
+REG-182,2026-11-30,Monday,Noche,Redes/Video,TikT***_Feed,Planeado desbordado,46.6,0,4.0
+REG-183,2026-11-30,Monday,Mañana,Cambio de contexto/Procrastinacion,Lap_G*,Planeado desbordado,9.8,1,2.0
+REG-184,2026-12-01,Tuesday,Tarde,Redes/Video,Stream_L***,No planeado,37.7,3,1.0
+REG-185,2026-12-01,Tuesday,Mañana,Cambio de contexto/Procrastinacion,Pestanas_V***,No planeado,6.5,2,3.0
+REG-186,2026-12-01,Tuesday,Mañana,Mensajes/Chats,G*** N*****,No planeado,195.0,5,3.0
+REG-187,2026-12-02,Wednesday,Noche,Traslados/Espera,Trafico_A**,No planeado,89.7,1,2.0
+REG-188,2026-12-02,Wednesday,Madrugada,Traslados/Espera,Retraso_M***,Planeado desbordado,260.0,1,3.0
+REG-189,2026-12-02,Wednesday,Mañana,Redes/Video,TikT***_Feed,Planeado desbordado,31.5,1,3.0
+REG-190,2026-12-03,Thursday,Madrugada,Mensajes/Chats,Grp_T******,Planeado desbordado,6.6,2,4.0
+REG-191,2026-12-03,Thursday,Mañana,Traslados/Espera,Espera_T*****,Planeado desbordado,71.1,4,
+REG-192,2026-12-03,Thursday,Mañana,Redes/Video,Reels_I***,No planeado,19.3,2,3.0
+REG-193,2026-12-04,Friday,Noche,Mensajes/Chats,F*****,Planeado desbordado,31.4,2,1.0
+REG-194,2026-12-04,Friday,Tarde,Cambio de contexto/Procrastinacion,Tab_S**,No planeado,29.5,2,3.0
+REG-195,2026-12-04,Friday,Tarde,Traslados/Espera,Retraso_M***,Planeado desbordado,80.5,2,1.0
+REG-196,2026-12-05,Saturday,Mañana,Traslados/Espera,Retraso_M***,No planeado,81.3,2,2.0
+REG-197,2026-12-05,Saturday,Tarde,Mensajes/Chats,K**** O*****,Planeado desbordado,5.6,0,1.0
+REG-198,2026-12-05,Saturday,Mañana,Cambio de contexto/Procrastinacion,Lap_G*,No planeado,38.5,1,1.0
+REG-199,2026-12-06,Sunday,Noche,Traslados/Espera,Espera_T*****,Planeado desbordado,102.8,2,3.0
+REG-200,2026-12-06,Sunday,Tarde,Traslados/Espera,Ruta_C******,No planeado,210.0,0,2.0
+REG-201,2026-12-06,Sunday,Mañana,Redes/Video,Reels_I***,No planeado,20.0,0,1.0
+REG-202,2026-12-07,Monday,Mañana,Mensajes/Chats,K**** O*****,Planeado desbordado,,5,1.0
+REG-203,2026-12-07,Monday,Mañana,Redes/Video,Shorts_Y*,Planeado desbordado,43.1,1,4.0
+REG-204,2026-12-07,Monday,Noche,Interrupciones/Encargos,Mandado_C***,No planeado,16.1,2,2.0
+REG-205,2026-12-08,Tuesday,Tarde,Interrupciones/Encargos,A****_C***,No planeado,15.3,3,1.0
+REG-206,2026-12-08,Tuesday,Tarde,Mensajes/Chats,Grp_T******,No planeado,7.1,0,4.0
+REG-207,2026-12-08,Tuesday,Noche,Mensajes/Chats,G*** N*****,No planeado,,5,3.0
+REG-208,2026-12-09,Wednesday,Tarde,Mensajes/Chats,K**** O*****,No planeado,5.2,5,4.0
+REG-209,2026-12-09,Wednesday,Noche,Redes/Video,YT_S*****,Planeado desbordado,24.3,0,2.0
+REG-210,2026-12-09,Wednesday,Noche,Mensajes/Chats,V***_B**,No planeado,20.8,3,3.0
